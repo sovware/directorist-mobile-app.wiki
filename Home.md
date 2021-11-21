@@ -19,6 +19,7 @@
     * 1280x1920px
 * AppStore and PlayStore access to submit the app.
 * Firebase credentials.
+* Google PlayStore banner (500x1024px)
 
 ***
 Please contact support to share details...
