@@ -17,9 +17,17 @@
     * 720x1280px
     * 960x1600px
     * 1280x1920px
-* AppStore and PlayStore access to submit the app.
 * Firebase credentials.
-* Google PlayStore banner (500x1024px)
+
+### Google PlayStore Submission Requirements
+* PlayStore access to submit your app.
+* Preview screenshots - min 2 and max 8 screenshots allowed and the size minimum 1080x1920px (9:16) [official guidelines](https://support.google.com/googleplay/android-developer/answer/9866151)
+* Featured image - 1024x500px [JPEG or 24-bit PNG (no alpha)]
+
+### Apple AppStore Submission Requirements
+* AppStore access to submit your app.
+* Preview screenshots - maximum 5 allowed
+* Featured image
 
 ***
 Please contact support to share details...
